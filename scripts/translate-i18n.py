@@ -3,6 +3,8 @@ import json
 from glob import glob
 from openai import OpenAI
 
+import utils.transport
+import utils.session
 client = OpenAI(
     # This is the default and can be omitted
     api_key=os.environ.get("OPENAI_API_KEY")
